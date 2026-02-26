@@ -1,0 +1,74 @@
+/*-----------------------------------------------------------------------
+ body
+-----------------------------------------------------------------------*/
+body {
+	background-color: #ffd700;
+	font-family: メイリオ;
+	width: 100%;
+	margin : 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+/*-----------------------------------------------------------------------
+ header
+-----------------------------------------------------------------------*/
+.div_header {
+	background-color: #ffffff;
+	display: block;
+	margin : 20px 20px 40px 20px;
+	padding: 8px 8px 8px 8px;
+	border-radius: 20px 20px 20px 20px;
+}
+
+.div_header_title {
+	width: 640px;
+	padding: 8px 0px 8px 16px;
+}
+
+.div_header_menu_button_list {
+	display: flex;
+	gap: 8px;
+	padding: 0px 0px 0px 16px;
+}
+
+.header_menu_button {
+	background-color: #fffacd;
+	width: 120px;
+	height: 32px;
+	padding: 4px 4px 4px 4px;
+	border-radius: 16px 16px 16px 16px;
+	border: none;
+	solid: #ffd700;
+	box-shadow: 4px 4px 8px -2px;
+	
+	&:hover {
+		background: #ffffff;
+		transform: translateY(-2px);
+		border: 20px;
+	}
+	
+	&:active {
+		transform: translateY(0);
+	}
+}
+
+/*-----------------------------------------------------------------------
+ canvas
+-----------------------------------------------------------------------*/
+.div_canvas {
+	background-color: #ffffff;
+	margin : 20px 0px 40px 0px;
+	padding: 0px 0px 0px 0px;
+}
+
+/*-----------------------------------------------------------------------
+ hooter
+-----------------------------------------------------------------------*/
+.div_hooter {
+	background-color: #ffd700;
+	height: 40px;
+	padding: 40px 8px 8px 8px;
+	border-radius: 0px 0px 0px 0px;
+	text-align: center;
+}
+

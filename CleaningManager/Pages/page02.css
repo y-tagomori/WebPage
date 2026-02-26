@@ -1,0 +1,12 @@
+/*-----------------------------------------------------------------------
+ contents
+-----------------------------------------------------------------------*/
+.div_canvas_contents {
+	display: block;
+	padding: 8px 40px 8px 40px;
+}
+
+.dcc_memberlist {
+	padding: 8px 40px 8px 40px;
+	text-align: left;
+}
